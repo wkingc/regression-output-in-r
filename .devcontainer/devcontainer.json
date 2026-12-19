@@ -1,0 +1,15 @@
+{
+  "name": "Regression Output in R",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "postCreateCommand": "Rscript -e 'renv::restore(prompt = FALSE)'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "openai.chatgpt",
+        "quarto.quarto",
+        "ms-vscode.live-server"
+      ]
+    }
+  }
+}
